@@ -1,4 +1,5 @@
 ## 複製同學的內容 看懂了並無修改
+* CODE
 ```js
 import { Application, Router, send } from "https://deno.land/x/oak/mod.ts";
  
@@ -87,11 +88,18 @@ console.log('start at : http://127.0.0.1:8000')
 
 await app.listen({ port: 8000 });
 ```
-
-```html
+* ADD
+```js
 <form action="/people/add" method="post">
     <input type="text" name="name" placeholder="name"/>
     <input type="text" name="tel" placeholder="tel"/>
     <input type="submit" value="Add">
 </form>
+```
+* FIND
+```js
+
+```
+* INDEX
+```js 
 ```
