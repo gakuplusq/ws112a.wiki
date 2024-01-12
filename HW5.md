@@ -91,7 +91,7 @@ async function create(ctx) {
 console.log('Server run at http://127.0.0.1:8000')
 await app.listen({ port: 8000 });
 ```
-* 
+* RENDER
 ```js
 export function layout(title, content) {
   return `
@@ -174,7 +174,7 @@ export function list(posts) {
   <p><a href="/search/search">查找聯絡人</a></p>
   `;
   /*
-  const nameToFind = "范逸俊";
+  const nameToFind = "張無忌";
   const regex = new RegExp(`<h2>${nameToFind}</h2>`);
 
   const filteredList = list.filter(item => regex.test(item));*/
