@@ -1,3 +1,5 @@
+複製同學的寫法 看懂了但沒有修改
+```js
 import { Application, Router } from "https://deno.land/x/oak/mod.ts";
 
 const room = new Map();
@@ -53,3 +55,4 @@ app.use(router.allowedMethods());
 
 console.log("start at : http://127.0.0.1:8000");
 await app.listen({ port: 8000 });
+```
