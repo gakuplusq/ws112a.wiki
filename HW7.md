@@ -11,7 +11,7 @@ db.query("CREATE TABLE IF NOT EXISTS posts (id INTEGER PRIMARY KEY AUTOINCREMENT
 const posts = [
   { id: 0, title: '張無忌', body: '0999999999' },
   { id: 1, title: '周芷若', body: '0988888888' },
-  { id: 2, title: '趙敏', body: '0977777777' },];
+  { id: 2, title: '趙敏', body: '0977777777' },]
 
 const router = new Router()
 
