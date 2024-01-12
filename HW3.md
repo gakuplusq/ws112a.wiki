@@ -3,8 +3,8 @@ import { Application, Router } from "https://deno.land/x/oak/mod.ts";
 import * as render from './render.js';
 
 const posts = [
-  { id: 0, title: '張無忌', body: '0909090909' },
-  { id: 1, title: '周芷若', body: '0988888888' },
+  { id: 0, title: '周芷若', body: '0909090909' },
+  { id: 1, title: '張無忌', body: '0988888888' },
 ];
 
 const router = new Router();
