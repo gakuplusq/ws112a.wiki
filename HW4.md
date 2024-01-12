@@ -105,7 +105,7 @@ await app.listen({ port: 8000 });
 </form>
 ```
 * INDEX
-```js 
+```html
 <h1>人員管理系統</h1>
 
 <ol>
