@@ -98,8 +98,19 @@ await app.listen({ port: 8000 });
 ```
 * FIND
 ```js
-
+<form action="/people/find" method="post">
+    <input type="text" name="name" placeholder="name"/>
+    <input type="text" name="tel" placeholder="tel"/>
+    <input type="submit" value="Find">
+</form>
 ```
 * INDEX
 ```js 
+<h1>人員管理系統</h1>
+
+<ol>
+    <li><a href="/public/hw4(add).html">註冊 (Add)</a></li>
+    <li><a href="/public/hw4(find).html">登入 (Find)</a></li>
+</ol>
+
 ```
